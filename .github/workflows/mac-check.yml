@@ -1,0 +1,9 @@
+name: Mac check
+on: workflow_dispatch
+permissions: {}
+jobs:
+  mac:
+    runs-on: macos-15
+    timeout-minutes: 3
+    steps:
+      - run: sw_vers -productVersion
